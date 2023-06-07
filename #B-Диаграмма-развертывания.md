@@ -1,0 +1,1 @@
+![Диаграмма развертывания](https://sun9-12.userapi.com/impg/6yiDMQjUOqLVHR4jXgfvrGLu1mjktQvb41dx-A/CUZqBR2gZz8.jpg?size=362x67&quality=96&sign=8d9253470c2b935629b37d47f228120a&type=album)

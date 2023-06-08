@@ -3,3 +3,8 @@
 idea/, где вторая часть сайта, подробно рассказывает поэтапную установку и настройку программы. 
 
 ![INTe](https://sun9-39.userapi.com/impg/faNMbZlNTJW-_pIHsSPm6a2f6zh9BejUS5ecdw/m8RTNns1qvM.jpg?size=214x214&quality=95&sign=b2a87765a07865dda6f09cfd2882d4a5&type=album)
+
+## 2 Установка приложения
+После успешной установки среды разработки нужно перейти по ссылке https://github.com/Yuriiru/Clothing-store (GitHub - веб-сервис для хостинга IT-проектов) и нажать на зеленую кнопку «Code». Необходимо выбрать пункт «Download ZIP», представленный на рисунке 1.
+
+![Загрузка проекта](https://sun9-40.userapi.com/impg/hcgt1sf_ZlK30iqrPDoaaP_ok8nTjdgBfitWdA/VdCVkZXzOls.jpg?size=428x396&quality=96&sign=0f12f07463bf6b2082c00fbed33d0a6c&type=album)

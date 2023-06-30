@@ -43,3 +43,17 @@ idea/, где вторая часть сайта, подробно расска�
 ![файл «Config.java»](https://sun9-46.userapi.com/impg/LrmosLJaVX1McNDrrND-r_2lS_1ubSeiyg67bw/gkVGLiIYAik.jpg?size=694x526&quality=96&sign=18a608dab712cdd1da4d51eecdc19364&type=album)
 Рисунок 8 – файл «Config.java» <br>
 Нажмите на refresh в базе данных PostgreSQL, а затем run в IntelliJ IDEA.
+
+![Регистрация](https://psv4.userapi.com/c909218/u284227467/docs/d38/8ce423e5a8ea/Snimok_ekrana_2023-06-30_v_07_11_30.png?extra=wcvHP32OSpdMiM0FijqdRSib0DwxuhPbhfRjResxrvs6FnyVfD_ahZEYS8PADwYn3As7zZ6rCbCyYmFMvdj3567Cw_rZ2pzt1Xoc8TEJ05T-kqogUr9zwxPQhrrHoC62QJDpSMw77EtyLGxWqi0iJA)
+
+![Вход](https://psv4.userapi.com/c909218/u284227467/docs/d58/eb655dcdf758/Snimok_ekrana_2023-06-30_v_07_10_55.png?extra=c2MfM99M7l8ghqhoSvMa6uyJekijSiHZeVL4RFWazXFSKJjPvQUcL2Gfm3Xnqr_JY8qYzWl3BdC4F2JbIzVYLa0vrG0zMmpQ9vANahzrDHu9iZ06P1STmOmLi3k_aMGzOscLPsj-SF6naoUsCik4WQ)
+
+![Главная страница](https://psv4.userapi.com/c909618/u284227467/docs/d43/1f2e7ed8826d/Snimok_ekrana_2023-06-30_v_07_08_58.png?extra=C9Tbx_foWF4-T5zbMTDXiQ_lL61MqZ5lqsXMNuw_phBTh069lDdfxqA74FH5CkjzsbU3p-7oLaDZuv0v4f6riCy0nw1dyfRyD0T8M90i9-6O4YMc36_iFzAL7FLtGnOR0leEFnt3rNnlugedL4_OSw)
+
+![Главная страница](https://psv4.userapi.com/c909618/u284227467/docs/d58/266a94a14802/Snimok_ekrana_2023-06-30_v_07_09_37.png?extra=o701Lxce-8vk5lcP99jZmruR2adnOpV7VGphunqBShVOjM6s9OKupjR-VlzBRbfeFgLtR_1wZTLOWJECRplfAPI6i1jKRDwnjQ8_teJPMYLFdF0cXpNvppaFkYD6arrhllFCdLYQIATI6Kdjsn6-2w)
+
+![Корзина](https://psv4.userapi.com/c909618/u284227467/docs/d22/c70e89600f35/Snimok_ekrana_2023-06-30_v_07_10_13.png?extra=i92HJdhNarnx3xZb4DezodYkRypJvhsX_lTKWqKrx48-Y6GA75zOo4LdjPKeLi7tKCSDCWoPtef3OTethIvbW9tO2X0FjSe-UuhpVAyKbbkrrLT-rBu3DWzOUoYcuA2g-LBAlvdiDPbgbJ61XgLrHw)
+
+![Кабинет администратора](https://psv4.userapi.com/c909618/u284227467/docs/d26/28ca43c6330a/Snimok_ekrana_2023-06-30_v_07_12_32.png?extra=alu0QBvhbXr3ftmyYBGg_0gwRJux7P3pgq1XR59_8gANrUi11Rav38dqGxQbiHTo0CbkrhnB3Iu_kLA1nTLikFVGAbf0RWyF-MRCHgYSQ66fzQq7ZhU0JbY7Pl62dADKL7wFg8Ac8ypfy2X_CpK2rw)
+
+![Страница добавления](https://psv4.userapi.com/c909618/u284227467/docs/d20/6348b2bbab92/Snimok_ekrana_2023-06-30_v_07_13_05.png?extra=6ClxijY3QCZHQLzzIbS_BLzkayGOC9L0DWljWMhVj_OsWIwN5X19QPLenSgK5Cb8y1FlmMiWK-OKQPQDn0E1RKmvyPwIeSK6rm3q-s5Yw0mVbqtGkCHS7CJrRYOEyiCsQWCEegETPObO4aGhGe22jg)
